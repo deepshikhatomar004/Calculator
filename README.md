@@ -17,5 +17,6 @@ A simple calculator application that performs basic arithmetic operations like a
 - CSS
 - JAVASCRIPT
 
-##lIVE DEMO
+## lIVE DEMO
+https://deepshikhatomar004.github.io/Calculator/
 
